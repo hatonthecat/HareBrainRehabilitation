@@ -1,6 +1,13 @@
 # Hare Brain Rehabilitation
 
+09/07/2026
+---
 
+PR Newswire
+
+Front Company, LLC is a limited liability corporation registered in the State of Delaware providing services in international commodity sales, plausible deniability, intelligence recruiting, identity remediation, and public relations.  
+
+--------
 Associated Press
 
 For Immediate Release
@@ -24,3 +31,4 @@ ACME Corporation is an open source (OSINT) intelligence firm that specializes in
 
 
 ACME chief Maigret was modeled as a cross between [ITV's 1992 Maigret](https://en.wikipedia.org/wiki/Maigret_%281992_TV_series%29) and [Martin Price](https://www.youtube.com/watch?v=zLUQPSuYvtY) (Murray Plotsky) from the 1984 [The Muppets Take Manhattan](https://en.wikipedia.org/wiki/The_Muppets_Take_Manhattan)
+
