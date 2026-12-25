@@ -5,7 +5,7 @@
 
 Since 1948, the Office of Strategic Services (now the CIA) had an interest in hypnosis and the clairvoyant: https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/
 
-ACME's private intelligence firm has hired its first remote viewer, codenamed "Bistrodamus." Moonlighting on a temporary basis, he works only at night under the moonlight with a round bistro table, which he uses as his crystal ball. When the moon hits his eyes, as they say,
+ACME's private intelligence firm has hired its first remote viewer, codenamed "Bistrodamus." He hails from a lineage south of Savoy. Moonlighting on a temporary basis, he works only at night under the moonlight with a round bistro table, which he uses as his crystal ball. When the moon hits his eyes, as they say,
 
 "[Intro: Choir]
 In Napoli where love is king
