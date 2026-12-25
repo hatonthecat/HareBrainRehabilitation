@@ -1,5 +1,58 @@
 # Hare Brain Rehabilitation
 
+12-25-2026
+--
+
+Since 1948, the Office of Strategic Services (now the CIA) had an interest in hypnosis and the clairvoyant: https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/
+
+ACME's private intelligence firm has hired its first remote viewer, codenamed "Bistrodamus." Moonlighting on a temporary basis, he works only at night under the moonlight with a round bistro table, which he uses as his crystal ball. When the moon hits his eyes, as they say,
+
+[Intro: Choir]
+In Napoli where love is king
+When boy meets girl
+Here's what they say
+
+[Chorus: Dean Martin]
+When the moon hits your eye
+Like a big pizza pie, that's amore
+When the world seems to shine
+Like you've had too much wine, that's amore
+Bells will ring, ting-a-ling-a-ling
+Ting-a-ling-a-ling and you'll sing, "Vita bella"
+Hearts will play tippy-tippy-tay, tippy-tippy-tay
+Like a gay tarantella
+
+[Verse: Dean Martin]
+When the stars make you drool
+Just like a pasta e fasule, that's amore
+When you dance down the street
+With a cloud at your feet, you're in love
+When you walk in a dream
+But you know, you're not dreaming, signore
+Scusami, but you see
+Back in old Napoli, that's amore
+
+[Chorus: Choir & Dean Martin]
+When the moon hits your eye
+Like a big pizza pie, that's amore (That's amore)
+When the world seems to shine
+Like you've had too much wine, that's amore (That's amore)
+Bells will ring ting-a-ling-a-ling
+Ting-a-ling-a-ling and you'll sing, "Vita bella, vita bell-, vita bella"
+Hearts will play tippy-tippy-tay, tippy-tippy-tay
+Like a gay tarantella (Lucky fella)
+
+[Verse: Dean Martin & Choir]
+When the stars make you drool
+Just like a pasta e fasul, that's amore (That's amore)
+When you dance down the street
+With a cloud at your feet, you're in love
+When you walk in a dream
+But you know, you're not dreaming, signore
+Scusami, but you see
+Back in old Napoli, that's amore
+(Amore) That's amore"
+
 09/07/2026
 ---
 
